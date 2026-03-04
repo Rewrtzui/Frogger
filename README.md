@@ -2,11 +2,9 @@ Ergebnis eines abgeschlossenen Tutorials um sich mit Godot vertraut zu machen un
 
 
 
-Angewandte Skills:
-
-    Grundlegende Programmierfähigkeiten
-    Godot Engine
-    Arbeiten mit Assets
+Angewandte  bzw. gelernte Skills :
+- grundlegende Programmierfähigkeit (GDscript)
+- basic Godot-Engine Elemente lernen
 
 
 
